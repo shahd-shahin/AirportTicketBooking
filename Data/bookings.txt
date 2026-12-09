@@ -1,0 +1,9 @@
+1|1|1|Economy|200|Cancelled
+2|2|2|Business|375|Active
+3|3|3|Economy|180|Active
+4|4|4|FirstClass|700|Active
+5|5|5|Business|450|Active
+6|6|6|Economy|450|Cancelled
+7|7|7|FirstClass|475|Active
+8|8|8|Economy|320|Active
+9|1|10|Business|440|Active

@@ -1,0 +1,3 @@
+DepartureCountry,DestinationCountry,DepartureDate,DepartureAirport,ArrivalAirport,BasePrice
+Jordan,Spain,2027-04-10,AMM,MAD,250
+Turkey,Italy,2027-04-15,IST,FCO,300
